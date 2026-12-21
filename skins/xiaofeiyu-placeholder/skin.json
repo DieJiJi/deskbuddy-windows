@@ -1,0 +1,15 @@
+{
+  "name": "xiaofeiyu-placeholder",
+  "version": "0.1.0",
+  "description": "小飞鱼皮肤清单占位文件（不包含图片资源）",
+  "frames": {
+    "idle": "frames/idle.png",
+    "blink": "frames/blink.png",
+    "notify": "frames/notify.png",
+    "alert": "frames/alert.png"
+  },
+  "eye_anchor": {
+    "left": { "x": 44, "y": 48 },
+    "right": { "x": 96, "y": 48 }
+  }
+}
